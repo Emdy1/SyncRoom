@@ -1,0 +1,8 @@
+name: syncroom_server
+description: Standalone SyncRoom WebSocket server.
+publish_to: none
+version: 1.0.0
+environment:
+  sdk: ^3.9.2
+dev_dependencies:
+  test: ^1.26.0

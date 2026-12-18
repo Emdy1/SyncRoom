@@ -1,0 +1,33 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "SyncRoom client (Windows)",
+      "type": "dart",
+      "request": "launch",
+      "program": "${workspaceFolder}/lib/main.dart",
+      "deviceId": "windows"
+    },
+    {
+      "name": "SyncRoom server",
+      "type": "dart",
+      "request": "launch",
+      "program": "${workspaceFolder}/server/bin/server.dart",
+      "cwd": "${workspaceFolder}/server",
+      "env": {
+        "SYNCROOM_HOST": "0.0.0.0",
+        "SYNCROOM_PORT": "4000"
+      }
+    }
+  ],
+  "compounds": [
+    {
+      "name": "SyncRoom client + server (Windows)",
+      "configurations": [
+        "SyncRoom server",
+        "SyncRoom client (Windows)"
+      ],
+      "stopAll": true
+    }
+  ]
+}
